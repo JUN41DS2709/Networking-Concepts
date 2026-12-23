@@ -31,6 +31,8 @@
 > It serves as the interface between the user, software applications, and the network.
 >
 > This layer provides network services such as HTTP, HTTPS, SMTP, SNMP, and FTP to applications.
+>
+> Connects applications to the network  - lets apps and programs like browsers , email clients , and file tools send and recieve network requests
 
 **Example:**
 
