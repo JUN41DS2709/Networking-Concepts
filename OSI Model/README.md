@@ -32,7 +32,7 @@
 >
 > This layer provides network services such as HTTP, HTTPS, SMTP, SNMP, and FTP to applications.
 >
-> Connects applications to the network  - lets apps and programs like browsers , email clients , and file tools send and recieve network requests
+> Connects applications to the network  - lets apps and programs like browsers , email clients , and file tools send and recieve network requests allowing them to communicate over the network and exchange data 
 
 **Example:**
 
