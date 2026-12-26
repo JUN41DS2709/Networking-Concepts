@@ -59,6 +59,7 @@
 > Its primary responsibility is data translation, compression, encryption, and decryption.
 >
 > It translates data into a common format so that the receiving application can understand it correctly.
+Think of it as a translator between different data representations.
 >
 > It can also compress data to improve transmission efficiency and encrypt data to enhance security.
 >
